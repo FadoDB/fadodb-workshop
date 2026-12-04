@@ -1,6 +1,6 @@
 # FadoDB Workshop
 
-The open face of [FadoDB](https://github.com/MojoHand70/fadodb): a web
+The open face of [FadoDB](https://github.com/FadoDB/fadodb): a web
 application for people to use, and to design, what runs on a FadoDB
 server.
 
@@ -198,7 +198,7 @@ as `FADODB_URL`, to `fadodb exec`.
 
 The folder is yours to answer for: a script in it acts as whoever is
 signed in. The engine's chapter on
-[serving a database](https://github.com/MojoHand70/fadodb/blob/main/docs/manual/serving-a-database.md#the-pages-of-a-face)
+[serving a database](https://github.com/FadoDB/fadodb/blob/main/docs/manual/serving-a-database.md#the-pages-of-a-face)
 says what a server hands out from it and under which header.
 
 ## Run the checks
