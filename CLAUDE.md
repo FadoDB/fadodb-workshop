@@ -4,7 +4,7 @@ Guidance for AI-assisted development sessions in this repository.
 
 ## What Workshop is
 
-The open face of [FadoDB](https://github.com/MojoHand70/fadodb): a web
+The open face of [FadoDB](https://github.com/FadoDB/fadodb): a web
 application that talks to a FadoDB server, for people to use, and to
 design, what runs on it. It is a separate application; the engine does
 not depend on it. Read `docs/adr/` before changing anything.

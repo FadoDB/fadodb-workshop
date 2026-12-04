@@ -1,7 +1,7 @@
 # Decision records
 
 One file per decision, as in
-[FadoDB](https://github.com/MojoHand70/fadodb/tree/main/docs/adr). A
+[FadoDB](https://github.com/FadoDB/fadodb/tree/main/docs/adr). A
 record goes in as Proposed and is Accepted on the owner's word. A record
 is never edited after acceptance; a change is a new record that amends
 or supersedes the old one, and the old one's status line says so. Copy
